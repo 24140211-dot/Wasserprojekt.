@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Reservar</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;700&display=swap" rel="stylesheet"> 
+
+<style>
+body {
+    margin: 0;
+   font-family: 'Poppins', sans-serif;
+    background-image: url('https://i.pinimg.com/564x/03/94/6d/03946d2dec77e8c8b6f325010f266144.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #000; 
+}
+
+nav {
+    backdrop-filter: blur(10px);
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+nav a {
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: #1b263b;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 60px;
+    font-size: 45px;
+        }
+
+
+.contenedor {
+    width: 85%;
+    margin: auto;
+    margin-top: 30px;
+    padding: 30px;
+    background: rgba(255,255,255,0.8);
+    border-radius: 20px;
+    backdrop-filter: blur(8px);
+}
+
+.titulo-sec {
+    
+            text-align: center;
+            margin-top: 80px;
+           
+        }
+
+
+.boton {
+    display: inline-block;
+    background-color: #1b263b;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    transform: scale(1.05);
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    font-size: 16px;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+button {
+    background-color: #1b263b;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.exito {
+    display: none;
+    margin-top: 20px;
+    padding: 15px;
+    background: #4CAF50;
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="tienda.html">Tienda</a>
+    <a href="ckd.html"> Comentarios</a>
+    <a href="donaciones.html">Donaciones</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="carrito.html">Carrito</a>
+    <a href="reservar.html">Reservar</a>
+
+</nav>
+
+<h1>Reservar Consulta con un Experto 👩‍🔬👨‍🔬</h1>
+
+<div class="contenedor">
+
+    <h2 class="titulo-sec">Objetivo</h2>
+    <p>Permitir a los usuarios ponerse en contacto directo con un experto para obtener asesoría personalizada sobre la implementación de sistemas de agua potable con energías renovables.</p>
+
+    <h2 class="titulo-sec">Servicios Disponibles</h2>
+    <ul>
+        <li><strong>Asesoría Gratuita:</strong> Consulta de 30 minutos con un experto.</li>
+        <li><strong>Formularios de Consulta:</strong> Los usuarios pueden dejar una duda detallada.</li>
+        <li><strong>Consultas Técnicas:</strong> Llamadas con técnicos especializados para proyectos grandes.</li>
+    </ul>
+
+    <a class="boton" href="#formulario">Habla con un Experto</a>
+
+    <h2 class="titulo-sec" id="formulario">Formulario de Consulta</h2>
+
+    <label>Nombre completo:</label>
+    <input type="text" id="nombre">
+
+    <label>Correo electrónico:</label>
+    <input type="email" id="correo">
+
+    <label>Tipo de consulta:</label>
+    <select id="tipo">
+        <option>Agua potable</option>
+        <option>Energía solar</option>
+        <option>Energía eólica</option>
+        <option>Energía hidráulica</option>
+        <option>Proyecto completo</option>
+    </select>
+
+    <label>Describe tu necesidad:</label>
+    <textarea id="mensaje" rows="5"></textarea>
+
+    <h2 class="titulo-sec">Agenda tu Consulta</h2>
+
+    <label>Fecha de consulta:</label>
+    <input type="date" id="fecha">
+
+    <label>Hora:</label>
+    <input type="time" id="hora">
+
+    <button onclick="enviar()">Reservar</button>
+
+    <div id="exito" class="exito">
+        ✔️ ¡Tu consulta ha sido reservada con éxito!  
+        Te contactaremos pronto

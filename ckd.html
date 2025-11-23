@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Comentarios</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;700&display=swap" rel="stylesheet"> 
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-image: url('https://img2.wallspic.com/crops/1/6/3/4/6/164361/164361-mar-agua-liquido-paisaje_natural-afterglow-1536x2048.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+}
+
+nav {
+    backdrop-filter: blur(10px);
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+nav a {
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: #1b263b;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 40px;
+}
+
+.form-container {
+    width: 80%;
+    max-width: 800px;
+    margin: 40px auto;
+    background: rgba(0, 0, 0, 0.55);
+    padding: 30px;
+    border-radius: 15px;
+}
+
+label {
+    font-weight: 700;
+    margin-top: 15px;
+    display: block;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border-radius: 8px;
+    border: none;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #1b263b;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #233554;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="tienda.html">Tienda</a>
+    <a href="ckd.html"> Comentarios</a>
+    <a href="donaciones.html">Donaciones</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="carrito.html">Carrito</a>
+    <a href="reservar.html">Reservar</a>
+
+</nav>
+
+<h1>Comentarios</h1>
+
+<div class="form-container">
+    <form>
+        <label>¿Qué es lo que más te gusta de nuestro producto?</label>
+        <textarea rows="3"></textarea>
+
+        <label>¿Qué es lo que menos te gusta de nuestro producto?</label>
+        <textarea rows="3"></textarea>
+
+        <label>¿Qué aspecto o función podríamos mejorar?</label>
+        <textarea rows="3"></textarea>
+
+        <label>¿Hay algo que te gustaría añadir o que eches en falta?</label>
+        <textarea rows="3"></textarea>
+
+        <label>¿Cómo describirías tu experiencia general con nuestro producto?</label>
+        <textarea rows="3"></textarea>
+
+        <label>¿Qué tan satisfecho/a estás con nuestro servicio? (Escala del 1 al 5)</label>
+        <select>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+        </select>
+
+        <label>¿Qué probabilidad hay de que recomiendes nuestro producto/servicio a un amigo o colega? (0 a 10)</label>
+        <select>
+            <option>0</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+
+        <label>¿Has utilizado nuestro servicio antes?</label>
+        <select>
+            <option>Sí</option>
+            <option>No</option>
+        </select>
+
+        <label>¿Cuáles son las razones principales por las que eligió nuestro producto?</label>
+        <textarea rows="3"></textarea>
+
+        <label>¿Cómo calificarías tu satisfacción general con nuestro servicio de atención al cliente?</label>
+        <select>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+        </select>
+
+        <button type="submit">Enviar Comentarios</button>
+    </form>
+</div>
+
+</body>
+</html>

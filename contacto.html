@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Contacto</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    /* Fondo de gotas de agua (mismo que en las otras páginas) */
+    background-image: url('https://images.unsplash.com/photo-1518837695005-2083093ee35b');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+}
+
+nav {
+    backdrop-filter: blur(10px);
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+nav a {
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: #1b263b;
+}
+
+/* Encabezado */
+h1 {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 45px;
+    color: #fff;
+}
+
+/* Tarjeta central con texto legible (texto en negro dentro) */
+.contenedor {
+    width: 85%;
+    max-width: 700px;
+    margin: 40px auto;
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 18px;
+    color: #000; /* texto negro dentro del recuadro */
+    font-size: 18px;
+    line-height: 1.6;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+.dato {
+    margin-bottom: 12px;
+}
+
+.dato strong { color: #003049; }
+
+.enlace {
+    color: #003049;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.enlace:hover { text-decoration: underline; }
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="tienda.html">Tienda</a>
+    <a href="ckd.html"> Comentarios</a>
+    <a href="donaciones.html">Donaciones</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="carrito.html">Carrito</a>
+    <a href="reservar.html">Reservar</a>
+
+</nav>
+
+<h1>Contacto</h1>
+
+<div class="contenedor">
+    <p class="dato"><strong>📍 Dirección (Plantel Fundación Azteca):</strong><br>
+    Av. Acueducto de Guadalupe 25,<br>
+    Col. Santa Isabel Tola, Gustavo A. Madero,<br>
+    Ciudad de México, C.P. 07700</p>
+
+    <p class="dato"><strong>📞 Teléfono:</strong><br>
+    <a class="enlace" href="tel:+525548282826">55 48 28 28 26</a></p>
+
+    <p class="dato"><strong>✉️ Correo electrónico:</strong><br>
+    <a class="enlace" href="mailto:24140211@plantelazteca.edu.mx">24140211@plantelazteca.edu.mx</a></p>
+</div>
+
+</body>
+</html>

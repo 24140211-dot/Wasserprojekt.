@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Tienda</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzmvrwu4FgQXoAVsrtlO3aY3EvKNvcXYz5WA&s'); /* Fondo de gotas de agua */
+    background-size: cover;
+    background-position: center;
+    color: #000; /* TEXTO NEGRO */
+}
+
+nav {
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.7);
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+nav a {
+    color: #000;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+    font-weight: 600;
+}
+
+nav a:hover {
+    background-color: #c7e7ff;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 45px;
+    text-shadow: 0 0 5px #ffffff;
+    color: #000;
+}
+
+/* Productos */
+.tienda {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    width: 90%;
+    margin: 40px auto;
+}
+
+.card {
+    background: rgba(255,255,255,0.80);
+    border-radius: 20px;
+    padding: 20px;
+    backdrop-filter: blur(10px);
+    text-align: center;
+    color: #000; /* texto negro dentro de las tarjetas */
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    margin: 10px 0;
+}
+
+.card p {
+    font-size: 14px;
+    color: #000;
+}
+
+.precio {
+    font-size: 20px;
+    font-weight: bold;
+    color: #003049;
+}
+
+select {
+    padding: 8px;
+    border-radius: 10px;
+    border: 2px solid #003049;
+    margin-top: 10px;
+    color: #000;
+}
+
+button {
+    width: 100%;
+    margin-top: 12px;
+    padding: 12px;
+    border: none;
+    background: #003049;
+    color: #fff;
+    border-radius: 12px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1b4965;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="servicios.html">Servicios</a>
+    <a href="tienda.html">Tienda</a>
+    <a href="ckd.html">Comentarios</a>
+    <a href="donaciones.html">Donaciones</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="carrito.html">Carrito</a>
+    <a href="reservar.html">Reservar</a>
+</nav>
+
+<h1>Tienda</h1>
+
+<div class="tienda">
+
+    <!-- 1. Filtro solar de agua -->
+    <div class="card">
+        <img src="https://cdn11.bigcommerce.com/s-g6xc349ydi/images/stencil/original/products/127/4855/planta-industrial-de-ultrafiltracion-solar__18857.1603756421.jpg?c=2" alt="Filtro solar de agua">
+        <h3>Filtro Solar de Agua</h3>
+        <p>Sistema que purifica agua usando energía solar.</p>
+        <p class="precio"> $2,000 MXN</p>
+        <select><option>1</option><option>2</option><option>4</option><option>6</option></select>
+        <button>Añadir al carrito</button>
+    </div>
+
+    <!-- 2. Mini purificador -->
+    <div class="card">
+        <img src="https://i5.walmartimages.com/asr/26a1c472-550f-4a78-9c85-615824c1a64c.12a7ed3bcdf71e7c9a7b3f20878add1d.png?odnHeight=612&odnWidth=612&odnBg=FFFFFF" alt="Purificador">
+        <h3>Mini Purificador Doméstico</h3>
+        <p>Purificador compacto ideal para casas y oficinas.</p>
+        <p class="precio">$800 MXN</p>
+        <select><option>1</option><option>2</option><option>4</option><option>6</option></select>
+        <button>Añadir al carrito</button>
+    </div>
+
+    <!-- 3. Bomba hidráulica -->
+    <div class="card">
+        <img src="https://i5.walmartimages.com/asr/5213ac63-fe33-4150-a334-33038f61a3dc.ed6145ff4a3a77f7b747851164dc4429.jpeg" alt="Bomba hidráulica">
+        <h3>Bomba Hidráulica</h3>
+        <p>Bomba profesional de presión para sistemas de agua.</p>
+        <p class="precio">$3,500 MXN</p>
+        <select><option>1</option><option>2</option><option>4</option><option>6</option></select>
+        <button>Añadir al carrito</button>
+    </div>
+
+    <!-- 4. Bombas de agua eolica -->
+    <div class="card">
+        <img src="https://i.pinimg.com/474x/87/3d/53/873d5375243eb9ed307841b92a713143.jpg" alt="Panel solar">
+        <h3>Bombas de agua eolica</h3>
+        <p>Bombas impulsadas por turbinas eólicas para extraer agua.</p>
+        <p class="precio">$1,200 MXN</p>
+        <select><option>1</option><option>2</option><option>4</option><option>6</option></select>
+        <button>Añadir al carrito</button>
+    </div>
+
+    <!-- 5. Destilador solar -->
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBua08_HE8yU6M8wfMbtx0cq0wr9s31EEajQ&s" alt="Destilador solar">
+        <h3>Destilador Solar</h3>
+        <p>Equipo que destila agua usando energía solar.</p>
+        <p class="precio"> $1,000 MXN</p>
+        <select><option>1</option><option>2</option><option>4</option><option>6</option></select>
+        <button>Añadir al carrito</button>
+    </div>
+
+    <!-- 6. Estación de agua potable -->
+    <div class="card">
+        <img src="https://www.nyfdecolombia.com/agua-potable/images/bocatoma/5.jpg" alt="Estación potable">
+        <h3>Estación de Agua Potable</h3>
+        <p>Punto completo de purificación y distribución.</p>
+        <p class="precio">$3,500 MXN</p>
+        <select><option>1</option><option>2</option><option>4</option><option>6</option></select>
+        <button>Añadir al carrito</button>
+    </div>
+
+    <!-- 7. Detector de fugas -->
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/61KeMyWaU5L.jpg" alt="Detector de fugas">
+        <h3>Detector de Fugas</h3>
+        <p>Sensor inteligente para tuberías.</p>
+        <p class="precio">$450 MXN</p>
+        <select><option>1</option><option>2</option><option>4</option><option>6</option></select>
+        <button>Añadir al carrito</button>
+    </div>
+
+    <!-- 8. Generador Hidroeléctrico para Comunidades Aisladas-->
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI0KH6zNuoLcclAKaZfI32bW54FrfrPphnuw&s" alt="Tinaco inteligente">
+        <h3>Generador Hidroeléctrico para Comunidades Aisladas</h3>
+        <p>Generador hidroeléctrico que alimenta tanto la iluminación como sistemas de purificación de agua.</p>
+        <p class="precio">$8,500 MXN</p>
+        <select><option>1</option><option>2</option><option>4</option><option>6</option></select>
+        <button>Añadir al carrito</button>
+    </div>
+
+</div>
+
+<script>
+// Funcionalidad para añadir al carrito y mostrar "Añadido"
+const botones = document.querySelectorAll('.card button');
+
+botones.forEach((boton) => {
+    boton.addEventListener('click', () => {
+        const card = boton.parentElement;
+        const nombre = card.querySelector('h3').innerText;
+        const precioTexto = card.querySelector('.precio').innerText.replace(/[^0-9\.-]+/g,"");
+        const precio = parseFloat(precioTexto);
+        const cantidad = parseInt(card.querySelector('select').value);
+
+        let carrito = JSON.parse(localStorage.getItem('carrito')) || [];
+
+        const productoExistente = carrito.find(item => item.nombre === nombre);
+        if(productoExistente){
+            productoExistente.cantidad += cantidad;
+        } else {
+            carrito.push({ nombre, precio, cantidad });
+        }
+
+        localStorage.setItem('carrito', JSON.stringify(carrito));
+
+        // Aviso temporal
+        let aviso = document.createElement('div');
+        aviso.innerText = 'Añadido ✅';
+        aviso.style.position = 'absolute';
+        aviso.style.background = '#1b263b';
+        aviso.style.color = 'white';
+        aviso.style.padding = '8px 12px';
+        aviso.style.borderRadius = '8px';
+        aviso.style.top = boton.getBoundingClientRect().top + window.scrollY - 40 + 'px';
+        aviso.style.left = boton.getBoundingClientRect().left + window.scrollX + 'px';
+        aviso.style.zIndex = 1000;
+        aviso.style.opacity = 0.9;
+        document.body.appendChild(aviso);
+
+        setTimeout(() => {
+            aviso.remove();
+        }, 1500);
+    });
+});
+</script>
+
+</body>
+</html>
